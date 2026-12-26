@@ -29,6 +29,7 @@
 
 ### 限制与校验
 
+- 聊天室全员消息和定向消息均不支持消息控制项（`controls`）。仅 [单聊消息](message_single.html#消息控制项) 和 [群聊消息](message_group.html#消息控制项) 支持设置消息控制项。
 - 接口调用过程中，请求体和扩展字段的总长度不能超过 5 KB。消息的其他限制，详见 [消息限制说明](/product/limitation.html#消息大小)。
 - 该接口不校验传入的发送方用户 ID 和作为接收方的聊天室 ID。如果你传入的发送方用户 ID 和聊天室 ID 不存在，服务器也不会报错，仍会照常发送消息。
 - 该接口不会检查接收方是否在黑名单中，也不会检查发送方是否被禁言。
@@ -1039,12 +1040,11 @@ curl -X POST -i 'https://XXXX/XXXX/XXXX/messages/chatrooms' \
   "body": {
     "msg": "testmessages"
   },
-  `chatroom_msg_level`: "high",
+  "chatroom_msg_level": "high",
   "roam_ignore_users": [],
   "ext": {
-       "key1": "value1"
-    },
-
+    "key1": "value1"
+  }
 }'
 ```
 
