@@ -11,21 +11,21 @@
       :xl="6"
       :lg="6"
     >
-     <DemoCard icon="https://main.qcloudimg.com/raw/b0211b0870806899009a17a4216ea65c.svg" title="Android" qrcode="/images/demo/android_ios.png" actionText="跑通 Android Demo" actionLink="https://github.com/easemob/easemob-demo-android" />
+     <DemoCard icon="https://main.qcloudimg.com/raw/b0211b0870806899009a17a4216ea65c.svg" title="Android" qrcode="/images/demo/android_ios.png" actionText="跑通 Android Demo" actionLink="https://github.com/Easemob-Community/easemob-demo-android" />
     </el-col><el-col
       :span="12"
       :md="8"
       :xl="6"
       :lg="6"
     >
-     <DemoCard icon="/sdk/iOS.svg" title="iOS" qrcode="/images/demo/android_ios.png" actionText="跑通 iOS Demo" actionLink="https://github.com/easemob/easemob-demo-ios" />
+     <DemoCard icon="/sdk/iOS.svg" title="iOS" qrcode="/images/demo/android_ios.png" actionText="跑通 iOS Demo" actionLink="https://github.com/Easemob-Community/easemob-demo-ios" />
     </el-col><el-col
       :span="12"
       :md="8"
       :xl="6"
       :lg="6"
     >
-   <DemoCard title="Web (Vue 3)" icon="/sdk/vue.svg"  actionText="跑通 Demo"   actionLink="https://github.com/easemob/webim-vue-demo/tree/demo-vue3" >
+   <DemoCard title="Web (Vue 3)" icon="/sdk/vue.svg"  actionText="跑通 Demo"   actionLink="https://github.com/Easemob-Community/easemob-demo-vue3" >
   <template #action>
     <button class="custom-button">
     <a href="https://webim-vue3.easemob.com/login">在线体验</a>
@@ -50,9 +50,9 @@
 
 | 客户端           | Demo   |
 | :------------- | :----- | 
-| Android | Kotlin Demo，v4.6.0 及以上： <br/> - 查看 [GitHub Demo 源码地址](https://github.com/easemob/easemob-demo-android)<br/> - 查看 [Gitee Demo 源码地址](https://gitee.com/easemob-code/easemob-demo-android ) | 
-| iOS   | Swift Demo，v4.6.0 及以上：<br/> - 查看 [GitHub Demo 源码地址](https://github.com/easemob/easemob-demo-ios)<br/> - 查看 [Gitee Demo 源码地址](https://gitee.com/easemob-code/easemob-demo-ios)  |
-| Web Vue | Vue 3 Demo：<br/> - 可查看 [Demo 文档](/document/web/demo_vue.html) |
+| Android | Kotlin Demo，v5.2.1 及以上： <br/> - 查看 [GitHub Demo 源码地址](https://github.com/Easemob-Community/easemob-demo-android) | 
+| iOS   | Swift Demo，v5.1.0 及以上：<br/> - 查看 [GitHub Demo 源码地址](https://github.com/Easemob-Community/easemob-demo-ios) |
+| Web Vue | Vue 3 Demo：<br/> - 可查看 [Demo 文档](https://github.com/Easemob-Community/easemob-demo-vue3) |
 | Web React | <br/> - 查看 [GitHub Demo 源码地址](https://github.com/easemob/easemob-demo-react/tree/dev_4.0)<br/> - 查看 [Gitee Demo 源码地址](https://gitee.com/easemob-code/easemob-demo-react/tree/dev_4.0) | 
 
 
