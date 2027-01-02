@@ -25,8 +25,8 @@
 
 ### 开发环境要求
 
-- XCode 26.0 及以上版本
-- Cocoapods 1.14.3及以上版本
+- Xcode 26.0 及以上版本
+- CocoaPods 1.14.3 及以上版本
 - 运行的 iOS 系统版本为 15.0 及以上
 
 ### 跑通步骤
@@ -34,11 +34,11 @@
 1. [创建应用](/product/console/app_create.html)。 
 2. [获取应用的 App Key](/product/console/app_manage.html#管理应用)。
 3. [创建用户](/product/console/operation_user.html#创建用户)。
-4. 从 [GitHub](https://github.com/easemob/easemob-demo-ios) 或 [Gitee](https://gitee.com/easemob-code/easemob-demo-ios) 下载即时通讯 IM Demo 项目源码。
-5. 下载完毕，打开 `EaseChatDemo` 目录，运行 `pod install`。
-6. 打开 `EaseChatDemo/CustomConstants/PublicDefines.swift` 文件，修改文件中的占位符，`AppKey` 填入步骤 2 获取的 App Key，`ServerHost`可以填入空字符串。
-7. 使用 XCode 打开 `EaseChatDemo.xcworkspace`，编译运行项目。
-8. 使用注册的用户 ID 和密码登录。
+4. 从 GitHub 下载 [iOS Demo 源码](https://github.com/Easemob-Community/easemob-demo-ios)。
+5. 在终端中进入项目根目录下包含 `Podfile` 的 `EaseChatDemo` 目录，运行 `pod install`。
+6. 在当前目录下打开 [`EaseChatDemo/CustomConstants/PublicDefines.swift`](https://github.com/Easemob-Community/easemob-demo-ios/blob/main/EaseChatDemo/EaseChatDemo/CustomConstants/PublicDefines.swift)，将 `AppKey` 替换为步骤 2 获取的 App Key。使用用户 ID 和密码登录时，`ServerHost` 可保留为空字符串。
+7. 使用 Xcode 打开当前目录下的 `EaseChatDemo.xcworkspace`。在真机上运行时，配置有效的开发者签名，然后编译运行项目。
+8. 在调试模式下，使用步骤 3 创建的用户 ID 和密码登录。
 
 ### App Server
 
@@ -49,14 +49,13 @@ App Server 为 Demo 提供以下功能：
 - 通过手机号获取验证码。
 - 通过手机号和验证码返回环信用户 ID 和环信用户 Token。
 - 上传头像并返回地址。
-- 根据用户的信息生成 [EaseCallKit](https://doc.easemob.com/document/ios/easecallkit.html) 登录所需的 Token。
+- 根据用户的信息生成 [EaseCallUIKit](/callkit/v5/ios/quickstart.html) 所需的 Token。
 - 获取音视频通话时环信用户 ID 和 Agora UID 的映射关系。
 
 你通过以下步骤部署 App Server：
 
 1. 部署 App Server。详见 [GitHub](https://github.com/easemob/easemob-im-app-server/tree/dev-demo) 或 [Gitee](https://gitee.com/easemob-code/easemob-demo-appserver/tree/dev-demo) 的服务端源码。  
-2. 在 Demo 工程目录下 `EaseChatDemo/CustomConstants/PublicDefines.swift` 文件中，填写 App Server 的域名或 IP 地址。
-3. 在 Demo 工程根目录下 `EaseChatDemo/CustomConstants/PublicDefines.swift` 文件中，填写声网AppId。
+2. 在跑通步骤第 6 步的 `PublicDefines.swift` 文件中，将 `ServerHost` 设置为你部署的 App Server 地址。
 
 **服务端中的 App Key 要跟客户端的 App Key 保持一致。**
 
@@ -64,14 +63,14 @@ App Server 为 Demo 提供以下功能：
 
 - 环信IM SDK pod 'HyphenateChat'
 - 环信 IM UI 库 pod 'EaseChatUIKit'
-- 环信音视频 UI 库 pod 'EaseCallKit'
-- 声网音视频 SDK pod 'AgoraRtcEngine_iOS'
+- 环信音视频 UI 库 pod 'EaseCallUIKit'
 
 三方库包含：
 
 ```
 - Swift JSON 解析库 pod 'KakaJSON'
 - 封装FFDB的便捷化数据库 pod 'SwiftFFDBHotFix'
+- SQLite 数据库封装库 pod 'FMDB'
 ```
 
 ## 主要模块介绍

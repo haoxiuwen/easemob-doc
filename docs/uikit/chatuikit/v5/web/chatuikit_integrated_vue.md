@@ -1,6 +1,8 @@
 # Vue 集成单群聊 UIKit
 
-本文介绍如何在 Vue 项目中集成单群聊 UIKit。
+本文介绍如何通过 Veaury 在 Vue 项目中集成 React 单群聊 UIKit。
+
+如果你使用 Vue 3 开发项目，推荐直接集成环信 Vue 3 UIKit。详情参见 [Vue UIKit 产品概述](/uikit/chatuikit/v5/web/vue_overview.html) 和 [Vue 3 Demo 源码](https://github.com/Easemob-Community/easemob-demo-vue3)。
 
 ## 前提条件
 

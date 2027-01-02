@@ -7,7 +7,7 @@
 你可以查看 UIKit 源码和 Android Demo 源码：
 
 - UIKit 源码：可查看 [GitHub](https://github.com/easemob/easemob-uikit-android) 或 [Gitee](https://gitee.com/easemob-code/easemob-uikit-android) 源码地址。
-- Android Demo：可查看 [GitHub](https://github.com/easemob/easemob-demo-android) 或 [Gitee](https://gitee.com/easemob-code/easemob-demo-android) 源码地址。
+- Android Demo：可查看 [GitHub 源码](https://github.com/Easemob-Community/easemob-demo-android)。
 
 Demo 的体验与运行说明详见 [体验 Demo](demo.html)。
 
